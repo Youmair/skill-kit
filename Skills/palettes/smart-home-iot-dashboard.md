@@ -1,0 +1,57 @@
+---
+name: smart-home-iot-dashboard
+type: palette
+category: palettes
+platforms: [ui-ux-pro-max-skill]
+source: local ~/.claude/skills/ui-ux-pro-max/data/colors.csv
+license: MIT
+url_sources:
+  - https://github.com/AnaghaSarmalkar/ui-ux-pro-max
+fetched_at: 2026-05-13
+status: enriched
+---
+
+# Smart Home/IoT Dashboard — Color Palette
+
+Dark tech + status green
+
+## Tokens
+
+| Role | Hex | Swatch |
+|---|---|---|
+| Primary | `#1E293B` | ![swatch](https://singlecolorimage.com/get/1E293B/40x20.png) |
+| Secondary | `#334155` | ![swatch](https://singlecolorimage.com/get/334155/40x20.png) |
+| CTA | `#22C55E` | ![swatch](https://singlecolorimage.com/get/22C55E/40x20.png) |
+| Background | `#0F172A` | ![swatch](https://singlecolorimage.com/get/0F172A/40x20.png) |
+| Text | `#F8FAFC` | ![swatch](https://singlecolorimage.com/get/F8FAFC/40x20.png) |
+| Border | `#475569` | ![swatch](https://singlecolorimage.com/get/475569/40x20.png) |
+
+## CSS variables
+
+```css
+:root {
+  --primary:    #1E293B;
+  --secondary:  #334155;
+  --cta:        #22C55E;
+  --background: #0F172A;
+  --text:       #F8FAFC;
+  --border:     #475569;
+}
+```
+
+## Tailwind config (custom colors)
+
+```js
+colors: {
+  primary:    '#1E293B',
+  secondary:  '#334155',
+  cta:        '#22C55E',
+  background: '#0F172A',
+  text:       '#F8FAFC',
+  border:     '#475569',
+}
+```
+
+## Related
+- [[design-token]] (workflow for managing palettes)
+- [[color-system]] (UI design skill)

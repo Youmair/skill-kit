@@ -1,0 +1,20 @@
+# --- Non-v1 Skills folders (kept locally, excluded from the published v1 set) ---
+# Stubs, vendor-only annotations, or content whose redistribution rights aren't verified.
+Skills/industries/
+Skills/templates/
+Skills/presets/
+Skills/frameworks/
+Skills/layouts/
+Skills/tokens/
+
+# --- Misfiled / private, not part of skill-kit ---
+# Unrelated private meeting notes that landed in this folder; not the methodology doc.
+Brain-Build-Retrospective.md
+
+# --- Launch drafts (kept local; contain placeholder URLs until the repo is live) ---
+launch/
+
+# --- OS / editor cruft ---
+.DS_Store
+**/.DS_Store
+.obsidian/workspace*

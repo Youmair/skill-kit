@@ -1,0 +1,57 @@
+---
+name: senior-care-elderly
+type: palette
+category: palettes
+platforms: [ui-ux-pro-max-skill]
+source: local ~/.claude/skills/ui-ux-pro-max/data/colors.csv
+license: MIT
+url_sources:
+  - https://github.com/AnaghaSarmalkar/ui-ux-pro-max
+fetched_at: 2026-05-13
+status: enriched
+---
+
+# Senior Care/Elderly — Color Palette
+
+Calm blue + reassuring green
+
+## Tokens
+
+| Role | Hex | Swatch |
+|---|---|---|
+| Primary | `#0369A1` | ![swatch](https://singlecolorimage.com/get/0369A1/40x20.png) |
+| Secondary | `#38BDF8` | ![swatch](https://singlecolorimage.com/get/38BDF8/40x20.png) |
+| CTA | `#22C55E` | ![swatch](https://singlecolorimage.com/get/22C55E/40x20.png) |
+| Background | `#F0F9FF` | ![swatch](https://singlecolorimage.com/get/F0F9FF/40x20.png) |
+| Text | `#0C4A6E` | ![swatch](https://singlecolorimage.com/get/0C4A6E/40x20.png) |
+| Border | `#E0F2FE` | ![swatch](https://singlecolorimage.com/get/E0F2FE/40x20.png) |
+
+## CSS variables
+
+```css
+:root {
+  --primary:    #0369A1;
+  --secondary:  #38BDF8;
+  --cta:        #22C55E;
+  --background: #F0F9FF;
+  --text:       #0C4A6E;
+  --border:     #E0F2FE;
+}
+```
+
+## Tailwind config (custom colors)
+
+```js
+colors: {
+  primary:    '#0369A1',
+  secondary:  '#38BDF8',
+  cta:        '#22C55E',
+  background: '#F0F9FF',
+  text:       '#0C4A6E',
+  border:     '#E0F2FE',
+}
+```
+
+## Related
+- [[design-token]] (workflow for managing palettes)
+- [[color-system]] (UI design skill)

@@ -1,0 +1,259 @@
+Will fetch 204 files from designmd.ai (skipped 20 already-downloaded).
+Warmup: sleeping 60s to let rate-limit window reset before starting...
+
+  [  1/204] OK    design-system-luxury-brand                          (10,898 bytes)
+  [  2/204] OK    event-proposal-deck                                 (10,872 bytes)
+  [  3/204] OK    universidad-panamericana                            ( 5,921 bytes)
+  [  4/204] OK    carpro                                              ( 4,785 bytes)
+  [  5/204] OK    carpro-mobile                                       ( 3,378 bytes)
+  [  6/204] OK    memorial-financeiro-ibmm                            (11,271 bytes)
+  [  7/204] OK    karya                                               (10,895 bytes)
+  [  8/204] OK    fixflow-odoo                                        (   439 bytes)
+  [  9/204] OK    software-requirements-srs                           ( 4,833 bytes)
+  [ 10/204] OK    cooking-app-design                                  (   627 bytes)
+  [ 11/204] OK    designmd-ai-darkgreen                               (15,288 bytes)
+  [ 12/204] OK    chef-red-broadcast                                  ( 7,697 bytes)
+  [ 13/204] OK    chef-shopvibe                                       ( 6,406 bytes)
+  [ 14/204] OK    chef-rawblock                                       ( 6,022 bytes)
+  [ 15/204] OK    chef-ember-studio                                   ( 5,686 bytes)
+  [ 16/204] OK    chef-green-deck                                     ( 6,657 bytes)
+  [ 17/204] OK    chef-nomadkit                                       (   811 bytes)
+  [ 18/204] OK    chef-octo-code                                      ( 6,391 bytes)
+  [ 19/204] OK    chef-violet-issue                                   ( 7,285 bytes)
+  [ 20/204] OK    chef-studioblank                                    ( 7,941 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 21/204] FAIL  chef-crypto-blue                                    (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 22/204] OK    chef-localguide                                     (   824 bytes)
+  [ 23/204] OK    chef-corpscale                                      ( 6,147 bytes)
+  [ 24/204] OK    chef-open-serif                                     ( 6,001 bytes)
+  [ 25/204] OK    chef-learnflow                                      ( 6,648 bytes)
+  [ 26/204] OK    chef-marketnest                                     ( 6,509 bytes)
+  [ 27/204] OK    chef-resortlux                                      (   794 bytes)
+  [ 28/204] OK    chef-studioblank-design-system                      ( 6,065 bytes)
+  [ 29/204] OK    chef-purple-stream                                  ( 7,196 bytes)
+  [ 30/204] OK    chef-bouncebox                                      ( 7,112 bytes)
+  [ 31/204] OK    chef-prismatic-pay                                  ( 7,765 bytes)
+  [ 32/204] OK    chef-devlog                                         (10,830 bytes)
+  [ 33/204] OK    chef-creative-crimson                               ( 8,440 bytes)
+  [ 34/204] OK    chef-coinpulse                                      ( 6,410 bytes)
+  [ 35/204] OK    chef-cloud-tower                                    ( 6,954 bytes)
+  [ 36/204] OK    chef-kidlearn                                       ( 6,172 bytes)
+  [ 37/204] OK    chef-typegallery-design-system                      ( 6,501 bytes)
+  [ 38/204] OK    chef-nordic-yellow                                  ( 6,187 bytes)
+  [ 39/204] OK    chef-fooddash                                       ( 5,811 bytes)
+  [ 40/204] OK    chef-trust-blue-pay                                 ( 5,281 bytes)
+  [ 41/204] OK    chef-esportsarena                                   ( 6,876 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 42/204] FAIL  chef-homenest                                       (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 43/204] OK    chef-coral-stay                                     ( 6,471 bytes)
+  [ 44/204] OK    chef-urbanloft                                      ( 6,243 bytes)
+  [ 45/204] OK    chef-wandermap                                      (   775 bytes)
+  [ 46/204] OK    chef-greenleaf                                      ( 6,418 bytes)
+  [ 47/204] OK    chef-luxcart                                        ( 6,644 bytes)
+  [ 48/204] OK    chef-budgetzen                                      ( 6,552 bytes)
+  [ 49/204] OK    chef-terminalui-design-system                       ( 6,650 bytes)
+  [ 50/204] OK    chef-auction-quad                                   ( 5,854 bytes)
+  [ 51/204] OK    chef-swoosh-bold                                    ( 8,126 bytes)
+  [ 52/204] OK    chef-propertyvue                                    ( 6,438 bytes)
+  [ 53/204] OK    chef-cafeblend                                      ( 5,953 bytes)
+  [ 54/204] OK    chef-doodlepad                                      ( 6,900 bytes)
+  [ 55/204] OK    chef-hrflow                                         ( 5,280 bytes)
+  [ 56/204] OK    chef-broadsheet                                     ( 5,586 bytes)
+  [ 57/204] OK    chef-govkit                                         ( 7,593 bytes)
+  [ 58/204] OK    chef-pulsepoint                                     ( 7,146 bytes)
+  [ 59/204] OK    chef-magspread                                      ( 5,493 bytes)
+  [ 60/204] OK    chef-pixeldiary                                     ( 9,590 bytes)
+  [ 61/204] OK    chef-zengrid                                        ( 6,239 bytes)
+  [ 62/204] OK    chef-noirluxe                                       ( 6,871 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 63/204] FAIL  chef-debugdeck                                      (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 64/204] OK    chef-rentease                                       ( 6,232 bytes)
+  [ 65/204] OK    chef-greenearth                                     ( 5,727 bytes)
+  [ 66/204] OK    chef-healhub                                        ( 7,088 bytes)
+  [ 67/204] OK    chef-dark-ride                                      ( 7,249 bytes)
+  [ 68/204] OK    chef-gitboard                                       ( 6,678 bytes)
+  [ 69/204] OK    chef-creatorhub                                     (   862 bytes)
+  [ 70/204] OK    chef-electric-volt                                  ( 7,233 bytes)
+  [ 71/204] OK    chef-createspace-design-system                      ( 6,308 bytes)
+  [ 72/204] OK    chef-archline-design-system                         ( 5,701 bytes)
+  [ 73/204] OK    chef-schemablue                                     ( 6,186 bytes)
+  [ 74/204] OK    chef-vaultline                                      ( 7,191 bytes)
+  [ 75/204] OK    chef-gbrosss                                        ( 5,789 bytes)
+  [ 76/204] OK    chef-campuskit                                      ( 6,869 bytes)
+  [ 77/204] OK    chef-codecademy                                     ( 7,508 bytes)
+  [ 78/204] OK    chef-podwave                                        ( 5,645 bytes)
+  [ 79/204] OK    chef-blue-pulse                                     ( 7,860 bytes)
+  [ 80/204] OK    chef-bistromenu                                     ( 5,443 bytes)
+  [ 81/204] OK    chef-marblecrest                                    ( 6,614 bytes)
+  [ 82/204] OK    chef-prestige-purple                                ( 6,379 bytes)
+  [ 83/204] OK    chef-paystream                                      ( 6,603 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 84/204] FAIL  chef-ledgercraft                                    (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [ 85/204] OK    chef-red-cinema                                     ( 6,940 bytes)
+  [ 86/204] OK    chef-lime-commerce                                  ( 7,451 bytes)
+  [ 87/204] OK    chef-spark-mart                                     ( 5,980 bytes)
+  [ 88/204] OK    chef-quizforge                                      ( 7,331 bytes)
+  [ 89/204] OK    chef-streamflix                                     ( 5,658 bytes)
+  [ 90/204] OK    chef-complianceone                                  ( 5,631 bytes)
+  [ 91/204] OK    chef-mountain-view-bright                           ( 7,854 bytes)
+  [ 92/204] OK    chef-bullseye-red                                   ( 6,140 bytes)
+  [ 93/204] OK    chef-newsdesk-red                                   ( 7,268 bytes)
+  [ 94/204] OK    chef-supplygrid                                     ( 5,380 bytes)
+  [ 95/204] OK    chef-midnightops                                    ( 6,212 bytes)
+  [ 96/204] OK    chef-causeconnect                                   ( 5,509 bytes)
+  [ 97/204] OK    chef-owl-green                                      ( 5,876 bytes)
+  [ 98/204] OK    chef-blurple-guild                                  ( 7,900 bytes)
+  [ 99/204] OK    chef-emerald-base                                   ( 7,380 bytes)
+  [100/204] OK    chef-gray-paper                                     ( 8,201 bytes)
+  [101/204] OK    chef-wellpath                                       ( 6,714 bytes)
+  [102/204] OK    chef-pharmflow                                      ( 7,257 bytes)
+  [103/204] OK    chef-orange-cart                                    ( 7,529 bytes)
+  [104/204] OK    chef-apivault                                       ( 5,751 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [105/204] FAIL  chef-farmtable                                      (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [106/204] OK    chef-serif-journal                                  ( 8,163 bytes)
+  [107/204] OK    chef-pastel-transfer                                ( 7,680 bytes)
+  [108/204] OK    chef-mono-deploy                                    ( 6,954 bytes)
+  [109/204] OK    chef-navy-professional                              ( 6,544 bytes)
+  [110/204] OK    chef-velvetedge                                     ( 7,155 bytes)
+  [111/204] OK    chef-volunteerhub                                   ( 5,510 bytes)
+  [112/204] OK    chef-green-trade                                    ( 5,440 bytes)
+  [113/204] OK    chef-cupertino-minimal                              ( 6,363 bytes)
+  [114/204] OK    chef-channel-palette                                ( 7,984 bytes)
+  [115/204] OK    chef-gradient-story                                 ( 6,628 bytes)
+  [116/204] OK    chef-insureshield                                   ( 6,585 bytes)
+  [117/204] OK    chef-recipebook                                     ( 5,615 bytes)
+  [118/204] OK    chef-blue-grid                                      ( 4,933 bytes)
+  [119/204] OK    chef-stream-green                                   ( 6,065 bytes)
+  [120/204] OK    chef-neon-scroll                                    ( 7,036 bytes)
+  [121/204] OK    chef-quickmart                                      ( 6,871 bytes)
+  [122/204] OK    chef-pink-shot                                      ( 7,855 bytes)
+  [123/204] OK    chef-inkwell                                        ( 9,274 bytes)
+  [124/204] OK    chef-cartcraft                                      ( 6,336 bytes)
+  [125/204] OK    chef-indiecraft                                     ( 5,614 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [126/204] FAIL  chef-orange-forum                                   (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [127/204] OK    chef-blue-vault                                     ( 7,205 bytes)
+  [128/204] OK    chef-clearview                                      ( 8,201 bytes)
+  [129/204] OK    chef-social-blue                                    ( 6,612 bytes)
+  [130/204] OK    chef-pin-rouge                                      ( 6,825 bytes)
+  [131/204] OK    chef-tutorspace                                     ( 7,035 bytes)
+  [132/204] OK    brunopetrovic-aether-the-new-frontier               ( 3,860 bytes)
+  [133/204] OK    brunopetrovic-neural-synthesis                      ( 3,771 bytes)
+  [134/204] OK    brunopetrovic-nx9-neural-gateway                    ( 3,731 bytes)
+  [135/204] OK    brunopetrovic-freelance-designer-growth-partner     ( 5,234 bytes)
+  [136/204] OK    brunopetrovic-advancedture                          ( 4,052 bytes)
+  [137/204] OK    brunopetrovic-vertex-2                              ( 3,927 bytes)
+  [138/204] OK    brunopetrovic-webgl-scene-editor-skeuomorphic-2d    ( 3,948 bytes)
+  [139/204] OK    brunopetrovic-atmospheric-glass                     ( 8,356 bytes)
+  [140/204] OK    brunopetrovic-nexusech                              ( 3,971 bytes)
+  [141/204] OK    brunopetrovic-lumina                                ( 4,115 bytes)
+  [142/204] OK    brunopetrovic-design-documentation-production       ( 4,024 bytes)
+  [143/204] OK    brunopetrovic-security-diagnostics                  ( 3,500 bytes)
+  [144/204] OK    brunopetrovic-tactile-analytics-interface           ( 4,019 bytes)
+  [145/204] OK    brunopetrovic-nexusgrid                             ( 3,216 bytes)
+  [146/204] OK    brunopetrovic-aetherics                             ( 4,009 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [147/204] FAIL  brunopetrovic-pulsegrid                             (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [148/204] OK    brunopetrovic-aiface                                ( 3,914 bytes)
+  [149/204] OK    brunopetrovic-axiom                                 ( 3,949 bytes)
+  [150/204] OK    brunopetrovic-aura-connect-interface                ( 3,975 bytes)
+  [151/204] OK    brunopetrovic-aurelia-systems-grid                  ( 3,939 bytes)
+  [152/204] OK    brunopetrovic-autonomous-infrastructure-command     ( 4,012 bytes)
+  [153/204] OK    brunopetrovic-protocol-interface                    ( 3,997 bytes)
+  [154/204] OK    brunopetrovic-operative-selection                   ( 3,928 bytes)
+  [155/204] OK    brunopetrovic-vertex-platform                       ( 3,884 bytes)
+  [156/204] OK    brunopetrovic-nexuture                              ( 4,034 bytes)
+  [157/204] OK    brunopetrovic-nexus-v3                              ( 4,001 bytes)
+  [158/204] OK    brunopetrovic-meridian-geo                          ( 3,949 bytes)
+  [159/204] OK    brunopetrovic-platform-overview                     ( 3,366 bytes)
+  [160/204] OK    brunopetrovic-systems-interface                     ( 3,252 bytes)
+  [161/204] FAIL  brunopetrovic-neurovox-neural-audio-engine          (__ERROR__:The read operation timed out)
+  [162/204] OK    brunopetrovic-autonomous-traffic-vectors            ( 4,128 bytes)
+  [163/204] OK    brunopetrovic-paws-paths                            ( 8,220 bytes)
+  [164/204] OK    brunopetrovic-quantumetry                           ( 4,035 bytes)
+  [165/204] OK    brunopetrovic-vertexable                            ( 3,910 bytes)
+  [166/204] OK    brunopetrovic-nexlayer                              ( 3,957 bytes)
+  [167/204] OK    brunopetrovic-globation                             ( 3,927 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [168/204] FAIL  brunopetrovic-aurora-gl                             (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [169/204] OK    brunopetrovic-nexum                                 ( 4,022 bytes)
+  [170/204] OK    brunopetrovic-blackbox-ai                           (24,851 bytes)
+  [171/204] OK    brunopetrovic-morph                                 (19,095 bytes)
+  [172/204] OK    brunopetrovic-nexus-globa                           ( 4,011 bytes)
+  [173/204] OK    brunopetrovic-quantum-network                       ( 3,962 bytes)
+  [174/204] OK    brunopetrovic-whitex                                ( 3,951 bytes)
+  [175/204] OK    brunopetrovic-nexus-vision-logic                    ( 4,100 bytes)
+  [176/204] OK    brunopetrovic-quantum-data-synchronization          ( 3,885 bytes)
+  [177/204] OK    brunopetrovic-aura-platform                         ( 3,882 bytes)
+  [178/204] OK    brunopetrovic-aegisnode-global-kinetic-network      ( 3,998 bytes)
+  [179/204] OK    brunopetrovic-auracore-spatial-visualization-system  ( 3,963 bytes)
+  [180/204] OK    brunopetrovic-atmospheric-command-nexus             ( 3,948 bytes)
+  [181/204] OK    brunopetrovic-synapse-enterprise-intelligence       ( 3,971 bytes)
+  [182/204] OK    brunopetrovic-nexural                               ( 8,044 bytes)
+  [183/204] OK    brunopetrovic-system-focus-override-remix           ( 3,875 bytes)
+  [184/204] OK    brunopetrovic-extracta-system-terminal              ( 3,775 bytes)
+  [185/204] OK    brunopetrovic-network-reboot                        ( 3,899 bytes)
+  [186/204] OK    brunopetrovic-omnicore-quantum-mesh                 ( 3,917 bytes)
+  [187/204] OK    brunopetrovic-nexus-core-autonomous-systems         ( 3,969 bytes)
+  [188/204] OK    brunopetrovic-quantum-architecture-features         ( 3,423 bytes)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [189/204] FAIL  brunopetrovic-cognitive-processing-hub              (__HTTP_ERROR__:429)
+        [429 — waiting 30s before retry 1]
+        [429 — waiting 60s before retry 2]
+  [190/204] OK    brunopetrovic-nexus-analytics-dashboard             ( 3,995 bytes)
+  [191/204] OK    brunopetrovic-syntagma-cinematic-data-extraction    ( 4,036 bytes)
+  [192/204] OK    brunopetrovic-diagnostic-architecture-model-teardown  ( 4,008 bytes)
+  [193/204] OK    brunopetrovic-financial-saas-platform-metrics       ( 4,016 bytes)
+  [194/204] OK    brunopetrovic-system-telemetry                      ( 3,510 bytes)
+  [195/204] OK    brunopetrovic-enterprize                            ( 7,848 bytes)
+  [196/204] OK    brunopetrovic-choose-your-reality                   ( 3,958 bytes)
+  [197/204] OK    brunopetrovic-nexus-core-2                          ( 3,984 bytes)
+  [198/204] OK    brunopetrovic-velocity-infrastructure-for-scale     ( 4,054 bytes)
+  [199/204] OK    brunopetrovic-nexis-compute-enterprise-ai-infrastructure  ( 4,013 bytes)
+  [200/204] OK    brunopetrovic-temporal-resonance-array              ( 3,909 bytes)
+  [201/204] OK    brunopetrovic-legal-sys-automated-compliance-interface  ( 3,958 bytes)
+  [202/204] OK    shopify-clone                                       (19,841 bytes)
+  [203/204] OK    supabase-clone                                      (14,652 bytes)
+  [204/204] OK    notion-clone                                        (22,044 bytes)
+
+Downloaded: 194
+Skipped:    20
+Failed:     10
+
+Failures (likely slug mismatch — manual mapping needed):
+  chef-crypto-blue  → /chef/crypto-blue  → __HTTP_ERROR__:429
+  chef-homenest  → /chef/homenest  → __HTTP_ERROR__:429
+  chef-debugdeck  → /chef/debugdeck  → __HTTP_ERROR__:429
+  chef-ledgercraft  → /chef/ledgercraft  → __HTTP_ERROR__:429
+  chef-farmtable  → /chef/farmtable  → __HTTP_ERROR__:429
+  chef-orange-forum  → /chef/orange-forum  → __HTTP_ERROR__:429
+  brunopetrovic-pulsegrid  → /brunopetrovic/pulsegrid  → __HTTP_ERROR__:429
+  brunopetrovic-neurovox-neural-audio-engine  → /brunopetrovic/neurovox-neural-audio-engine  → __ERROR__:The read operation timed out
+  brunopetrovic-aurora-gl  → /brunopetrovic/aurora-gl  → __HTTP_ERROR__:429
+  brunopetrovic-cognitive-processing-hub  → /brunopetrovic/cognitive-processing-hub  → __HTTP_ERROR__:429

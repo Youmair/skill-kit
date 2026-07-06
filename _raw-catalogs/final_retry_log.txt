@@ -1,0 +1,22 @@
+Warmup 90s...
+  OK brunopetrovic-aurora-gl                            (3,758 bytes)
+  OK brunopetrovic-cognitive-processing-hub             (4,045 bytes)
+  OK brunopetrovic-neurovox-neural-audio-engine         (4,010 bytes)
+  OK brunopetrovic-pulsegrid                            (3,982 bytes)
+  OK brunopetrovic-runway-clone                         (25,443 bytes)
+  OK brunopetrovic-warp-clone                           (16,514 bytes)
+  [429 wait 45s]
+  [429 wait 90s]
+  ! chef-brushstroke: __HTTP_429__
+  [429 wait 45s]
+  OK chef-crypto-blue                                   (5,369 bytes)
+  OK chef-debugdeck                                     (6,171 bytes)
+  OK chef-farmtable                                     (5,582 bytes)
+  OK chef-flip7-2                                       (15,866 bytes)
+  OK chef-homenest                                      (6,248 bytes)
+  OK chef-ledgercraft                                   (6,541 bytes)
+  OK chef-medicare                                      (8,744 bytes)
+  OK chef-midnight-banking-dashboard                    (11,929 bytes)
+  OK chef-orange-forum                                  (6,467 bytes)
+
+Result: ok=15, fail=1

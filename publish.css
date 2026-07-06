@@ -1,0 +1,70 @@
+/* skill-kit — Obsidian Publish theme
+   Vault-root publish.css is picked up automatically by Obsidian Publish.
+   Self-contained, no external fonts/assets (works offline and under strict CSP). */
+
+:root {
+  --pub-accent: #6c5ce7;      /* skill-kit violet */
+  --pub-accent-soft: #efeafc;
+  --pub-ink: #1a1a2e;
+  --pub-muted: #6b7280;
+  --pub-rule: #ececf3;
+}
+
+/* Readable measure + calm typography */
+.published-container {
+  --font-text-size: 17px;
+  --line-width: 42rem;
+  color: var(--pub-ink);
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3 {
+  letter-spacing: -0.01em;
+  font-weight: 680;
+}
+.markdown-preview-view h1 { color: var(--pub-ink); }
+.markdown-preview-view h2 {
+  border-bottom: 1px solid var(--pub-rule);
+  padding-bottom: 0.25em;
+}
+
+/* Wiki-links in the skill-kit accent so the graph-ness reads in prose too */
+.markdown-preview-view a.internal-link {
+  color: var(--pub-accent);
+  text-decoration-color: var(--pub-accent-soft);
+  text-underline-offset: 2px;
+}
+.markdown-preview-view a.internal-link:hover {
+  background: var(--pub-accent-soft);
+  border-radius: 3px;
+}
+
+/* Tables (the MOC + palette hex tables) — tighter, scannable */
+.markdown-preview-view table {
+  font-size: 0.92em;
+  border-collapse: collapse;
+}
+.markdown-preview-view th {
+  background: var(--pub-accent-soft);
+  color: var(--pub-ink);
+  font-weight: 620;
+}
+.markdown-preview-view td,
+.markdown-preview-view th {
+  border: 1px solid var(--pub-rule);
+  padding: 6px 10px;
+}
+
+/* Code / frontmatter blocks — quiet, not shouty */
+.markdown-preview-view pre {
+  background: #f7f7fb;
+  border: 1px solid var(--pub-rule);
+  border-radius: 8px;
+}
+
+/* Graph view: let the category color-groups do the talking */
+.graph-view.color-fill { color: var(--pub-accent); }
+
+/* Site title / nav accents */
+.site-body-left-column .site-name { font-weight: 700; letter-spacing: -0.01em; }
